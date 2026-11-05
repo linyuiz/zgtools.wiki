@@ -708,7 +708,7 @@ Note: The first column is mandatory for Spaln. Only modify it after checking `ex
 
 ---
 
-### 2.3.4. Run log:
+### 2.3.4. Run log
 This example was tested using the rice T2T-NIP genome. You can download the genome and transcriptome data here:    
 Genome: https://ngdc.cncb.ac.cn/gwh/ncbi_assembly/2417393/show   
 RNA data: https://ngdc.cncb.ac.cn/gsa/browse/insdc/SRA1669491/SRX20950525   
