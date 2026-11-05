@@ -1,4 +1,4 @@
-# zgtools
+1. # Intruduction to zgtools
 
 🗒**zgtools** is a self-developed, highly integrated modular software suite containing over 200 functional modules, comprehensively covering various analysis tasks from conventional genomes to T2T genomes.     
 Its application scenarios include but are not limited to: **Survey evaluation, assembly, Hi-C-assisted assembly, T2T complete assembly, gene annotation, evolutionary analysis, centromere prediction, and various customized analyses**. Through a unified launcher interface, zgtools achieves efficient management of full-process analysis tasks, offering greater flexibility and customizability compared to Nextflow workflows.  
@@ -21,7 +21,7 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 
 # Module
 
-## CPhasing-mod
+## ⭐️CPhasing-mod⭐️
 [**CPhasing-mod**](https://github.com/linyuiz/CPhasing-mod) is a modified version of [**C-Phasing**](https://wangyibin.github.io/CPhasing/), featuring the following enhancements:
 
 1️⃣ Refactor the `nextflow + shell` pipeline to improve script readability and maintainability.
