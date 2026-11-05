@@ -24,7 +24,7 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 
 ---
 
-## Flowchart
+# Flowchart
 
 **Genome T2T Assemble Flowchart**:
 
@@ -33,7 +33,7 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 
 **Genome Annotation Flowchart**:
 
-<div align="center"><img width="1604" height="904" alt="image" src="https://github.com/user-attachments/assets/eb43c9db-a47d-4f59-8c4b-8b5931f6c3d2" /></div>
+<div align="center"><img alt="image" src="https://github.com/user-attachments/assets/eb43c9db-a47d-4f59-8c4b-8b5931f6c3d2" width=70%/></div>
 
 ---
 
