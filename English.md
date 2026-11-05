@@ -7,11 +7,6 @@ Its application scenarios include but are not limited to: **Survey evaluation, a
 
 🚩To date, zgtools has successfully completed T2T-level genome assemblies for more than 50 species, with related findings published in high-impact journals such as *HR*, *PBJ*, *GB*, and *NC*. For the vast majority of plants, mammals, and fish (including species with ZW/XY sex chromosomes), zgtools can effortlessly achieve complete T2T assembly and accurately resolve PAR (pseudoautosomal regions).  
 
-🚀In terms of efficiency, for genomes sized **300M–1G**:  
-- The full **Survey → Assembly → Hi-C** pipeline takes only **3–7 days**;  
-- The full **T2T Assembly → Gap Filling → Telomere Extension & Repair → Evaluation** pipeline takes only **7–14 days**;  
-- The full **RepeatAnno + ncRNA + DenovoAnno + TransAnno + HomoAnno + FuncAnno** pipeline takes only **3–5 days**.  
-
 Additionally, zgtools now offers comprehensive support for **ultra-large genomes** and **autopolyploid T2T**, covering T2T assembly and annotation. Its assembly metrics demonstrate outstanding performance:
 
 ⭐️Telomere-to-Telomere (T2T) metrics for a certain gymnosperm (**genome size> 20Gbp**) by【zgtools】:
@@ -21,19 +16,6 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 - Scaffold N50 reaches **2.12 Gbp**;
 - Assembly BUSCO completeness is **99.87%**;
 - Annotation BUSCO completeness is **99.92%**;
-
----
-
-# Flowchart
-
-**Genome T2T Assemble Flowchart**:
-
-<div align="center"><img alt="image" src="https://github.com/user-attachments/assets/7543b456-c446-4daf-98ed-40e364aeec28" width=70%/>
-</div>
-
-**Genome Annotation Flowchart**:
-
-<div align="center"><img alt="image" src="https://github.com/user-attachments/assets/eb43c9db-a47d-4f59-8c4b-8b5931f6c3d2" width=70%/></div>
 
 ---
 
