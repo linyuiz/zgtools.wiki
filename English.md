@@ -154,6 +154,8 @@ cphasing_path=~/software/CPhasing_v0.3.2      #C-Phasing software path
 2️⃣ Then, run `zgtools CPhasing-mod Run_CPhasing.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.           
 🚀 Now, `CPhasing-mod` can perform Hi-C scaffolding and Pore-C scaffolding simultaneously!!         
 
+---
+
 ### 2.1.4. Run log
 
 This is the command【`zgtools CPhasing-mod Run_CPhasing.cfg`】runtime log:   
@@ -282,7 +284,10 @@ The main output files are as follows:
 └── stat
     └── Reads.stat.xls(txt)
 
+---
+
 ## 2.2. ⭐️EDTA-mod
+
 [**EDTA-mod**](https://github.com/linyuiz/EDTA-mod) is a modified version of [**EDTA**](https://github.com/oushujun/EDTA).
 
 For those working on genome transposon annotation, EDTA (Extensive de novo TE Annotator) is a familiar name. It is currently recognized as one of the most accurate annotation pipelines, but the original workflow often presents several frustrating issues during execution:  
@@ -401,6 +406,8 @@ conda_path=/opt/conda                           #Conda Path
 ```
 2️⃣ Then, run `zgtools EDTA-mod Run_EDTA.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.            
 ✍️Note:​ You are free to set `TEtrimmer_run_mode`. This will create either a `run_TEtrimmer` or `skip_TEtrimmer` directory under `06.anno/`, where subsequent tasks will be executed without conflicting with other files.
+
+---
 
 ### 2.2.4. Run log
 
@@ -595,6 +602,8 @@ The output files are basically consistent with the EDTA output results, and the 
 
 ⭐️If you encounter any issues, feel free to ask in the issue section. Please also support the original authors. **If you use `GINGER-mod`, kindly cite it:**   
 Taniguchi T, Okuno M, Shinoda T, Kobayashi F, Takahashi K, Yuasa H, Nakamura Y, Tanaka H, Kajitani R, Itoh T. GINGER: an integrated method for high-accuracy prediction of gene structure in higher eukaryotes at the gene and exon level. DNA Res. 2023 Aug 1;30(4) <https://doi.org/10.1093/dnares/dsad017>
+
+---
 
 ### 2.3.1. Installation
 To install, first download the latest distribution tarball：[zgtools_latest.tar.gz](https://github.com/linyuiz/zgtools/releases) (not one of the Source code files!) from the github release page：https://github.com/linyuiz/zgtools/releases/. 
