@@ -24,6 +24,21 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 
 ---
 
+## Flowchart
+
+**Genome T2T Assemble Flowchart**:
+
+<div align="center"><img alt="image" src="https://github.com/user-attachments/assets/7543b456-c446-4daf-98ed-40e364aeec28" width=70%/>
+</div>
+
+**Genome Annotation Flowchart**:
+
+<div align="center"><img width="1604" height="904" alt="image" src="https://github.com/user-attachments/assets/eb43c9db-a47d-4f59-8c4b-8b5931f6c3d2" /></div>
+
+---
+
+# Module
+
 ## CPhasing-mod
 
 ⭐️ For the modified version of scaffolding tool `C-Phasing`, please visit: [CPhasing-mod](https://github.com/linyuiz/CPhasing-mod)    
