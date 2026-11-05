@@ -17,8 +17,6 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 - Assembly BUSCO completeness is **99.87%**;
 - Annotation BUSCO completeness is **99.92%**;
 
----
-
 # 2. Module
 
 ## 2.1. ⭐️CPhasing-mod
@@ -46,8 +44,6 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 - And ALLHiC
     > Xingtan Zhang, Shengcheng Zhang, Qian Zhao, Ray Ming, Haibao Tang. (2019) Assembly of allele-aware, chromosomal-scale autopolyploid genomes based on Hi-C data. Nature Plants, 5:833-845. doi: https://doi.org/10.1038/s41477-019-0487-8
 
----
-
 ### 2.1.1. Installation
 To install, first download the latest distribution tarball：[zgtools_latest.tar.gz](https://github.com/linyuiz/zgtools/releases) (not one of the Source code files!) from the github release page：https://github.com/linyuiz/zgtools/releases/. 
 
@@ -71,7 +67,6 @@ tar -zxvf zgtools*.tar.gz && cd zgtools && chmod +x zg*
 echo "export PATH=$PWD:\$PATH" >>~/.bashrc && source ~/.bashrc
 zgtools CPhasing-mod
 ```
----
 
 ### 2.1.2. Usage
 
@@ -95,8 +90,6 @@ Example3:
 
         zgtools CPhasing-mod help
 ```
-
----
 
 ### 2.1.3. Example
 1️⃣ First, run `zgtools CPhasing-mod example_cfg` to generate a sample configuration file, then modify the parameters below according to your needs:
@@ -153,8 +146,6 @@ cphasing_path=~/software/CPhasing_v0.3.2      #C-Phasing software path
 ```
 2️⃣ Then, run `zgtools CPhasing-mod Run_CPhasing.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.           
 🚀 Now, `CPhasing-mod` can perform Hi-C scaffolding and Pore-C scaffolding simultaneously!!         
-
----
 
 ### 2.1.4. Run log
 
@@ -285,8 +276,6 @@ The main output files are as follows:
     └── Reads.stat.xls(txt)
 ```
 
----
-
 ## 2.2. ⭐️EDTA-mod
 
 [**EDTA-mod**](https://github.com/linyuiz/EDTA-mod) is a modified version of [**EDTA**](https://github.com/oushujun/EDTA).
@@ -304,8 +293,6 @@ To address these problems, we recently undertook a complete overhaul of EDTA—i
 ⭐️If you encounter any issues, feel free to ask in the issue section. Please also support the original authors. **If you use EDTA, kindly cite it:**   
 
 Ou S., Su W., Liao Y., Chougule K., Agda J. R. A., Hellinga A. J., Lugo C. S. B., Elliott T. A., Ware D., Peterson T., Jiang N.✉, Hirsch C. N.✉ and Hufford M. B.✉ (2019). Benchmarking Transposable Element Annotation Methods for Creation of a Streamlined, Comprehensive Pipeline. Genome Biol. 20(1): 275. 
-
----
 
 ### 2.2.1. Installation
 To install, first download the latest distribution tarball：[zgtools_latest.tar.gz](https://github.com/linyuiz/zgtools/releases) (not one of the Source code files!) from the github release page：https://github.com/linyuiz/zgtools/releases. 
@@ -348,7 +335,6 @@ cd zgtools && chmod +x zg*
 #You can add zgtools to your $PATH
 #If zg-EDTA-mod cannot be found, please edit $ZG_BIN in zgtools
 ```
----
 
 ### 2.2.2. Usage
 
@@ -373,8 +359,6 @@ Example2:
 🚩For a multi-node Slurm cluster, the EDTA conda environment must be installed in the same path on each node to ensure functionality. Alternatively, you can package all the EDTA-mod scripts into a single image and distribute the Slurm tasks using that image.    
 🚩If you need a reliable TE library, you can check out: https://github.com/simonorozcoarias/PanTEon/   
 🚩Or you can download this file and unzip it：```wget https://www.dfam.org/releases/current/families/Dfam-RepeatMasker.lib.gz```.        
-
----
 
 ### 2.2.3. Example
 1️⃣ First, run `zgtools EDTA-mod example_cfg` to generate a sample configuration file, then modify the parameters below according to your needs:
@@ -407,8 +391,6 @@ conda_path=/opt/conda                           #Conda Path
 ```
 2️⃣ Then, run `zgtools EDTA-mod Run_EDTA.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.            
 ✍️Note:​ You are free to set `TEtrimmer_run_mode`. This will create either a `run_TEtrimmer` or `skip_TEtrimmer` directory under `06.anno/`, where subsequent tasks will be executed without conflicting with other files.
-
----
 
 ### 2.2.4. Run log
 
@@ -536,8 +518,6 @@ The Nextflow execution trace in the diagram has been hidden. For the specific ti
 
 <img alt="c4c7c44d-2e63-42df-bdc8-10469442ada6" src="https://github.com/user-attachments/assets/76bc64ad-9959-4515-84da-cc414f7676cb" />
 
----
-
 ### 2.2.5. Main output
 The output EDTA.TElib.fa is recommended to be adjusted using ```TEtrimmer``` for better TE annotation results.
 The output files are basically consistent with the EDTA output results, and the ⭐️-marked files are those commonly used by most people.
@@ -584,8 +564,6 @@ The output files are basically consistent with the EDTA output results, and the 
 └── LTR_insert_time.txt                 ⭐️
 ```
 
----
-
 ## 2.3. ⭐️GINGER-mod
 [**GINGER-mod**](https://github.com/linyuiz/GINGER-mod) is a modified version of [**GINGER**](https://github.com/i10labtitech/GINGER), featuring the following enhancements:
 
@@ -604,8 +582,6 @@ The output files are basically consistent with the EDTA output results, and the 
 ⭐️If you encounter any issues, feel free to ask in the issue section. Please also support the original authors. **If you use `GINGER-mod`, kindly cite it:**   
 Taniguchi T, Okuno M, Shinoda T, Kobayashi F, Takahashi K, Yuasa H, Nakamura Y, Tanaka H, Kajitani R, Itoh T. GINGER: an integrated method for high-accuracy prediction of gene structure in higher eukaryotes at the gene and exon level. DNA Res. 2023 Aug 1;30(4) <https://doi.org/10.1093/dnares/dsad017>
 
----
-
 ### 2.3.1. Installation
 To install, first download the latest distribution tarball：[zgtools_latest.tar.gz](https://github.com/linyuiz/zgtools/releases) (not one of the Source code files!) from the github release page：https://github.com/linyuiz/zgtools/releases/. 
 
@@ -618,7 +594,6 @@ tar -zxvf zgtools*.tar.gz && cd zgtools && chmod +x zg*
 echo "export PATH=$PWD:\$PATH" >>~/.bashrc && source ~/.bashrc
 zgtools GINGER-mod
 ```
----
 
 ### 2.3.2. Usage
 
@@ -706,8 +681,6 @@ Note: The first column is mandatory for Spaln. Only modify it after checking `ex
 | Conoidas | Apicomplexans – trypanosomes (Trypanosoma, etc.) |
           
 4️⃣ run `zgtools GINGER-mod Run_GINGER.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.      
-
----
 
 ### 2.3.4. Run log
 This example was tested using the rice T2T-NIP genome. You can download the genome and transcriptome data here:    
