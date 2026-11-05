@@ -534,7 +534,7 @@ Output: /EDTA/output_of_EDTA-mod/
 The Nextflow execution trace in the diagram has been hidden. For the specific time consumed by each process, please refer to the actual run .log file.    
 ⭐️The above tests were conducted on four nodes, each with 1TB of memory and 256 threads.
 
-<img width="1481" height="531" alt="c4c7c44d-2e63-42df-bdc8-10469442ada6" src="https://github.com/user-attachments/assets/76bc64ad-9959-4515-84da-cc414f7676cb" />
+<img alt="c4c7c44d-2e63-42df-bdc8-10469442ada6" src="https://github.com/user-attachments/assets/76bc64ad-9959-4515-84da-cc414f7676cb" />
 
 ---
 
@@ -703,7 +703,8 @@ Note: The first column is mandatory for Spaln. Only modify it after checking `ex
 | InsectBm | Insects – Lepidoptera (silkworm, etc.) |
 | Aconoida | Apicomplexans (Toxoplasma, Plasmodium; no trypanosomes) |
 | Archamoe | Amoebozoa / amoebae (amoeba, Leishmania, etc.) |
-| Conoidas | Apicomplexans – trypanosomes (Trypanosoma, etc.) |              
+| Conoidas | Apicomplexans – trypanosomes (Trypanosoma, etc.) |    
+          
 4️⃣ run `zgtools GINGER-mod Run_GINGER.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.      
 
 ---
