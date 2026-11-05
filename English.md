@@ -766,7 +766,7 @@ If you have any questions, you can ask in the issue section at: https://github.c
 Output: /project/test/NIP/output_of_GINGER-mod/
 ```
 
-### Main Output
+### 2.3.5. Main Output
 ```
 .
 ├── GINGER.gene.cds.fa               CDS fasta
