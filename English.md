@@ -764,6 +764,10 @@ If you have any questions, you can ask in the issue section at: https://github.c
 
 #######Results#######
 Output: /project/test/NIP/output_of_GINGER-mod/
+```
+
+### Main Output
+```
 .
 ├── GINGER.gene.cds.fa               CDS fasta
 ├── GINGER.gene.pep.fa               protein fasta
