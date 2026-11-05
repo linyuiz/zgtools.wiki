@@ -1,4 +1,4 @@
-1. # Intruduction to zgtools
+# 1. Intruduction to zgtools
 
 🗒**zgtools** is a self-developed, highly integrated modular software suite containing over 200 functional modules, comprehensively covering various analysis tasks from conventional genomes to T2T genomes.     
 Its application scenarios include but are not limited to: **Survey evaluation, assembly, Hi-C-assisted assembly, T2T complete assembly, gene annotation, evolutionary analysis, centromere prediction, and various customized analyses**. Through a unified launcher interface, zgtools achieves efficient management of full-process analysis tasks, offering greater flexibility and customizability compared to Nextflow workflows.  
@@ -19,9 +19,9 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 
 ---
 
-# Module
+# 2. Module
 
-## ⭐️CPhasing-mod⭐️
+## 2.1. ⭐️CPhasing-mod
 [**CPhasing-mod**](https://github.com/linyuiz/CPhasing-mod) is a modified version of [**C-Phasing**](https://wangyibin.github.io/CPhasing/), featuring the following enhancements:
 
 1️⃣ Refactor the `nextflow + shell` pipeline to improve script readability and maintainability.
@@ -48,8 +48,7 @@ Additionally, zgtools now offers comprehensive support for **ultra-large genomes
 
 ---
 
-### Installation
-#### Install with conda/mamba (Linux64) 
+### 2.1.1. Installation
 To install, first download the latest distribution tarball：[zgtools_latest.tar.gz](https://github.com/linyuiz/zgtools/releases) (not one of the Source code files!) from the github release page：https://github.com/linyuiz/zgtools/releases/. 
 
 ```shell
@@ -74,7 +73,7 @@ zgtools CPhasing-mod
 ```
 ---
 
-### Usage
+### 2.1.2. Usage
 
 You just need to soft link zgtools to your usual bin folder such as【~/bin】, or use an absolute path such as【/project/softawre/zgtools CPhasing-mod】.
 ```shell
@@ -99,7 +98,7 @@ Example3:
 
 ---
 
-### Example
+### 2.1.3. Example
 1️⃣ First, run `zgtools CPhasing-mod example_cfg` to generate a sample configuration file, then modify the parameters below according to your needs:
 ```
 ##Info
@@ -155,7 +154,7 @@ cphasing_path=~/software/CPhasing_v0.3.2      #C-Phasing software path
 2️⃣ Then, run `zgtools CPhasing-mod Run_CPhasing.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.           
 🚀 Now, `CPhasing-mod` can perform Hi-C scaffolding and Pore-C scaffolding simultaneously!!         
 
-### Run log
+### 2.1.4. Run log
 
 This is the command【`zgtools CPhasing-mod Run_CPhasing.cfg`】runtime log:   
 ```
@@ -261,7 +260,7 @@ The Nextflow execution trace in the diagram has been hidden. For the specific ti
 
 ---
 
-### Main output
+### 2.1.5. Main output
 The main output files are as follows:
 ```
 .
@@ -283,7 +282,7 @@ The main output files are as follows:
 └── stat
     └── Reads.stat.xls(txt)
 
-## EDTA-mod
+## 2.2. ⭐️EDTA-mod
 [**EDTA-mod**](https://github.com/linyuiz/EDTA-mod) is a modified version of [**EDTA**](https://github.com/oushujun/EDTA).
 
 For those working on genome transposon annotation, EDTA (Extensive de novo TE Annotator) is a familiar name. It is currently recognized as one of the most accurate annotation pipelines, but the original workflow often presents several frustrating issues during execution:  
@@ -302,8 +301,7 @@ Ou S., Su W., Liao Y., Chougule K., Agda J. R. A., Hellinga A. J., Lugo C. S. B.
 
 ---
 
-### Installation
-#### Install with conda/mamba (Linux64) 
+### 2.2.1. Installation
 To install, first download the latest distribution tarball：[zgtools_latest.tar.gz](https://github.com/linyuiz/zgtools/releases) (not one of the Source code files!) from the github release page：https://github.com/linyuiz/zgtools/releases. 
 
 ```shell
@@ -346,7 +344,7 @@ cd zgtools && chmod +x zg*
 ```
 ---
 
-### Usage
+### 2.2.2. Usage
 
 You just need to soft link zgtools to your usual bin folder such as【~/bin】, or use an absolute path such as【/project/softawre/zgtools EDTA-mod】.
 ```shell
@@ -372,7 +370,7 @@ Example2:
 
 ---
 
-### Example
+### 2.2.3. Example
 1️⃣ First, run `zgtools EDTA-mod example_cfg` to generate a sample configuration file, then modify the parameters below according to your needs:
 ```
 zgtools EDTA-mod example_cfg
@@ -404,7 +402,7 @@ conda_path=/opt/conda                           #Conda Path
 2️⃣ Then, run `zgtools EDTA-mod Run_EDTA.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.            
 ✍️Note:​ You are free to set `TEtrimmer_run_mode`. This will create either a `run_TEtrimmer` or `skip_TEtrimmer` directory under `06.anno/`, where subsequent tasks will be executed without conflicting with other files.
 
-### Run log
+### 2.2.4. Run log
 
 This is the command【```zgtools EDTA-mod Run_EDTA.cfg```】runtime log:   
 ```
@@ -532,7 +530,7 @@ The Nextflow execution trace in the diagram has been hidden. For the specific ti
 
 ---
 
-### Main output
+### 2.2.5. Main output
 The output EDTA.TElib.fa is recommended to be adjusted using ```TEtrimmer``` for better TE annotation results.
 The output files are basically consistent with the EDTA output results, and the ⭐️-marked files are those commonly used by most people.
 ```
@@ -580,7 +578,7 @@ The output files are basically consistent with the EDTA output results, and the 
 
 ---
 
-## GINGER-mod
+## 2.3. ⭐️GINGER-mod
 [**GINGER-mod**](https://github.com/linyuiz/GINGER-mod) is a modified version of [**GINGER**](https://github.com/i10labtitech/GINGER), featuring the following enhancements:
 
 1️⃣ Refactor the `nextflow + shell` pipeline to improve script readability and maintainability.
@@ -598,8 +596,7 @@ The output files are basically consistent with the EDTA output results, and the 
 ⭐️If you encounter any issues, feel free to ask in the issue section. Please also support the original authors. **If you use `GINGER-mod`, kindly cite it:**   
 Taniguchi T, Okuno M, Shinoda T, Kobayashi F, Takahashi K, Yuasa H, Nakamura Y, Tanaka H, Kajitani R, Itoh T. GINGER: an integrated method for high-accuracy prediction of gene structure in higher eukaryotes at the gene and exon level. DNA Res. 2023 Aug 1;30(4) <https://doi.org/10.1093/dnares/dsad017>
 
-### Installation
-## Install with conda/mamba (Linux64) 
+### 2.3.1. Installation
 To install, first download the latest distribution tarball：[zgtools_latest.tar.gz](https://github.com/linyuiz/zgtools/releases) (not one of the Source code files!) from the github release page：https://github.com/linyuiz/zgtools/releases/. 
 
 ```shell
@@ -613,7 +610,7 @@ zgtools GINGER-mod
 ```
 ---
 
-### Usage
+### 2.3.2. Usage
 
 You just need to soft link zgtools to your usual bin folder such as【~/bin】, or use an absolute path such as【/project/softawre/zgtools GINGER-mod】.
 ```shell
@@ -632,7 +629,7 @@ Example2:
         zgtools GINGER-mod Run_GINGER.cfg
 ```
 
-### Example
+### 2.3.3. Example
 1️⃣ First, run `zgtools GINGER-mod example_cfg` to generate a sample configuration file, then modify the parameters below according to your needs:
 ```
 Run_GINGER.cfg:
@@ -701,7 +698,7 @@ Note: The first column is mandatory for Spaln. Only modify it after checking `ex
 
 ---
 
-### Run log:
+### 2.3.4. Run log:
 This example was tested using the rice T2T-NIP genome. You can download the genome and transcriptome data here:    
 Genome: https://ngdc.cncb.ac.cn/gwh/ncbi_assembly/2417393/show   
 RNA data: https://ngdc.cncb.ac.cn/gsa/browse/insdc/SRA1669491/SRX20950525   
