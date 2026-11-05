@@ -283,6 +283,7 @@ The main output files are as follows:
 │           └── without_hcr.review.assembly                     ⭐️ 3. Juicebox: Assembly-->Import Modified Assembly
 └── stat
     └── Reads.stat.xls(txt)
+```
 
 ---
 
