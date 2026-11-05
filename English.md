@@ -683,7 +683,7 @@ Pezizomy        Morchella_eximia        /your/absolute/path/Morchella_eximia.pep
 Translate the following text:
 Note: The first column is mandatory for Spaln. Only modify it after checking `example.splan.check.txt`:    
 | Abbreviation | English Translation |
-|---|---|
+|:---:|:---:|
 | Angiosp | Angiosperms (Arabidopsis, rice, maize, etc.) |
 | Magnolio | Monocots (rice, maize, sorghum, etc.) |
 | Eudicoty | Eudicots (Arabidopsis, tomato, soybean, etc.) |
@@ -703,7 +703,7 @@ Note: The first column is mandatory for Spaln. Only modify it after checking `ex
 | InsectBm | Insects – Lepidoptera (silkworm, etc.) |
 | Aconoida | Apicomplexans (Toxoplasma, Plasmodium; no trypanosomes) |
 | Archamoe | Amoebozoa / amoebae (amoeba, Leishmania, etc.) |
-| Conoidas | Apicomplexans – trypanosomes (Trypanosoma, etc.) |    
+| Conoidas | Apicomplexans – trypanosomes (Trypanosoma, etc.) |
           
 4️⃣ run `zgtools GINGER-mod Run_GINGER.cfg`. If want to stop the job, please press `Ctrl + C`, not​ `Ctrl + Z`.      
 
