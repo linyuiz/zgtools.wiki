@@ -132,7 +132,7 @@ cphasing_plot_fontsize=auto                   #heatmap figure font size(auto|5|1
 cphasing_plot_dpi=300                         #plot figure dpi(150|300)
 cphasing_low_memory=yes                       #reduce memory hyperpartition(yes|no)
 ##3D-DNA
-3ddna_mapq=1                                  #build map for a specific mapq(0|1)
+3ddna_mapq=0                                  #build map for a specific mapq(0|1)
 3ddna_java_xms=50G                            #java initial heap size
 3ddna_java_xmx=750G                           #java maximum heap size
 3ddna_min_resolutions=5000                    #minimum resolutions(1000|5000|10000)
