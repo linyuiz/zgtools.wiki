@@ -164,7 +164,7 @@ data_3ddna_run_mode=yes                       #whether create .hic file(yes|no)
 fastp_threads=60                              #fastp threads
 ##C-Phasing
 ☆cphasing_hyperpartition_mode=haploid        #hyperpartition mode(haploid|phasing)
-☆cphasing_hic_aligner=minibwa,chromap        #chromap|bwa-mem2|minibwa
+☆cphasing_hic_aligner=minibwa                #chromap|bwa-mem2|minibwa
 ☆cphasing_porec_aligner=mm2plus              #minimap2|mm2plus
 ☆cphasing_threads=60                         #number of threads
 ☆cphasing_restriction_enzyme=GATC            #REs: GATC|AAGCTT
@@ -190,7 +190,7 @@ cphasing_plot_fontsize=auto                   #heatmap figure font size(auto|5|1
 cphasing_plot_dpi=300                         #plot figure dpi(150|300)
 cphasing_low_memory=yes                       #reduce memory hyperpartition(yes|no)
 ##3D-DNA
-3ddna_mapq=1                                  #build map for a specific mapq(0|1)
+3ddna_mapq=0                                  #build map for a specific mapq(0|1)
 3ddna_java_xms=50G                            #java initial heap size
 3ddna_java_xmx=750G                           #java maximum heap size
 3ddna_min_resolutions=5000                    #minimum resolutions(1000|5000|10000)
